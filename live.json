@@ -97,5 +97,38 @@
   "side": "Under",
   "line": "42.5",
   "picked_by": "John"
+ },
+ {
+  "id": "B105",
+  "league": "NFL",
+  "game_date": "2026-11-29",
+  "away": "Raiders",
+  "home": "Browns",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "38.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B106",
+  "league": "NFL",
+  "game_date": "2026-11-29",
+  "away": "Saints",
+  "home": "Bengals",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "48.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B107",
+  "league": "NFL",
+  "game_date": "2026-11-29",
+  "away": "Seahawks",
+  "home": "49ers",
+  "bet_type": "Spread",
+  "side": "Seahawks",
+  "line": "-1.5",
+  "picked_by": "System"
  }
 ]
