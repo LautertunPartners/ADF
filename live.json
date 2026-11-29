@@ -130,5 +130,16 @@
   "side": "Seahawks",
   "line": "-1.5",
   "picked_by": "System"
+ },
+ {
+  "id": "B108",
+  "league": "NFL",
+  "game_date": "2026-11-29",
+  "away": "Giants",
+  "home": "Colts",
+  "bet_type": "Spread",
+  "side": "Giants",
+  "line": "+1.5",
+  "picked_by": "John"
  }
 ]
