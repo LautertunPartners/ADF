@@ -1,1 +1,35 @@
-[]
+[
+ {
+  "id": "B109",
+  "league": "NFL",
+  "game_date": "2026-12-06",
+  "away": "Jaguars",
+  "home": "Bears",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "42.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B110",
+  "league": "NFL",
+  "game_date": "2026-12-06",
+  "away": "Bengals",
+  "home": "Browns",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "39.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B111",
+  "league": "NFL",
+  "game_date": "2026-12-06",
+  "away": "Commanders",
+  "home": "Titans",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "41.5",
+  "picked_by": "System"
+ }
+]
