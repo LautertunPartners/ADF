@@ -1389,5 +1389,44 @@
   "result": "W",
   "final_score": "Giants 34 - Colts 30",
   "units": "1"
+ },
+ {
+  "id": "B109",
+  "game_date": "2026-12-06",
+  "weekend": "2026-12-06",
+  "nfl_week": "13",
+  "league": "NFL",
+  "pick": "Jaguars/Bears Under 42.5",
+  "bet_type": "Under",
+  "opponent": "",
+  "result": "W",
+  "final_score": "Bears 27 - Jaguars 9 (36)",
+  "units": "1"
+ },
+ {
+  "id": "B110",
+  "game_date": "2026-12-06",
+  "weekend": "2026-12-06",
+  "nfl_week": "13",
+  "league": "NFL",
+  "pick": "Bengals/Browns Under 39.5",
+  "bet_type": "Under",
+  "opponent": "",
+  "result": "W",
+  "final_score": "Browns 27 - Bengals 10 (37)",
+  "units": "1"
+ },
+ {
+  "id": "B111",
+  "game_date": "2026-12-06",
+  "weekend": "2026-12-06",
+  "nfl_week": "13",
+  "league": "NFL",
+  "pick": "Commanders/Titans Under 41.5",
+  "bet_type": "Under",
+  "opponent": "",
+  "result": "L",
+  "final_score": "Titans 27 - Commanders 20 (47)",
+  "units": "-1"
  }
 ]
