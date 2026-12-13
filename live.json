@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "id": "B112",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Broncos",
+  "home": "Jets",
+  "bet_type": "Spread",
+  "side": "Broncos",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B113",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Saints",
+  "home": "Panthers",
+  "bet_type": "Spread",
+  "side": "Panthers",
+  "line": "-5.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B114",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Titans",
+  "home": "Lions",
+  "bet_type": "Spread",
+  "side": "Lions",
+  "line": "-9.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B115",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Chiefs",
+  "home": "Bengals",
+  "bet_type": "Spread",
+  "side": "Bengals",
+  "line": "+2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B116",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Giants",
+  "home": "Seahawks",
+  "bet_type": "Spread",
+  "side": "Giants",
+  "line": "+9.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B117",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Bills",
+  "home": "Packers",
+  "bet_type": "Spread",
+  "side": "Bills",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B118",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Texans",
+  "home": "Commanders",
+  "bet_type": "Over",
+  "side": "Over",
+  "line": "44.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B119",
+  "league": "NFL",
+  "game_date": "2026-12-13",
+  "away": "Bears",
+  "home": "Dolphins",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "40.5",
+  "picked_by": "System"
+ }
+]
