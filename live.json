@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "id": "B120",
+  "league": "CFB",
+  "game_date": "2026-12-18",
+  "away": "Indiana",
+  "home": "BYU",
+  "bet_type": "Spread",
+  "side": "Indiana",
+  "line": "+10.5",
+  "picked_by": "John"
+ }
+]
