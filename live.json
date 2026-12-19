@@ -42,49 +42,5 @@
   "side": "Under",
   "line": "40.5",
   "picked_by": "System"
- },
- {
-  "id": "B124",
-  "league": "CFB",
-  "game_date": "2026-12-26",
-  "away": "JMU",
-  "home": "Pittsburgh",
-  "bet_type": "Spread",
-  "side": "JMU",
-  "line": "-4.5",
-  "picked_by": "System"
- },
- {
-  "id": "B125",
-  "league": "CFB",
-  "game_date": "2026-12-26",
-  "away": "Marshall",
-  "home": "Central Michigan",
-  "bet_type": "Under",
-  "side": "Under",
-  "line": "47.5",
-  "picked_by": "System"
- },
- {
-  "id": "B126",
-  "league": "CFB",
-  "game_date": "2026-12-28",
-  "away": "Army",
-  "home": "Virginia Tech",
-  "bet_type": "Spread",
-  "side": "Army",
-  "line": "+2.5",
-  "picked_by": "System"
- },
- {
-  "id": "B127",
-  "league": "CFB",
-  "game_date": "2026-12-28",
-  "away": "Duke",
-  "home": "Arizona",
-  "bet_type": "Spread",
-  "side": "Arizona",
-  "line": "-5",
-  "picked_by": "System"
  }
 ]
