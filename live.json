@@ -9,5 +9,82 @@
   "side": "Indiana",
   "line": "+10.5",
   "picked_by": "John"
+ },
+ {
+  "id": "B121",
+  "league": "CFB",
+  "game_date": "2026-12-19",
+  "away": "Iowa",
+  "home": "Tennessee",
+  "bet_type": "Spread",
+  "side": "Iowa",
+  "line": "+3.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B122",
+  "league": "CFB",
+  "game_date": "2026-12-19",
+  "away": "Texas Tech",
+  "home": "Miami",
+  "bet_type": "Spread",
+  "side": "Texas Tech",
+  "line": "+7.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B123",
+  "league": "NFL",
+  "game_date": "2026-12-20",
+  "away": "Jaguars",
+  "home": "Texans",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "40.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B124",
+  "league": "CFB",
+  "game_date": "2026-12-26",
+  "away": "JMU",
+  "home": "Pittsburgh",
+  "bet_type": "Spread",
+  "side": "JMU",
+  "line": "-4.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B125",
+  "league": "CFB",
+  "game_date": "2026-12-26",
+  "away": "Marshall",
+  "home": "Central Michigan",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "47.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B126",
+  "league": "CFB",
+  "game_date": "2026-12-28",
+  "away": "Army",
+  "home": "Virginia Tech",
+  "bet_type": "Spread",
+  "side": "Army",
+  "line": "+2.5",
+  "picked_by": "System"
+ },
+ {
+  "id": "B127",
+  "league": "CFB",
+  "game_date": "2026-12-28",
+  "away": "Duke",
+  "home": "Arizona",
+  "bet_type": "Spread",
+  "side": "Arizona",
+  "line": "-5",
+  "picked_by": "System"
  }
 ]
