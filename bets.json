@@ -1532,5 +1532,57 @@
   "result": "L",
   "final_score": "Bears 29 - Dolphins 23 (52)",
   "units": "-1"
+ },
+ {
+  "id": "B120",
+  "game_date": "2026-12-18",
+  "weekend": "2026-12-20",
+  "nfl_week": "15",
+  "league": "CFB",
+  "pick": "Indiana +10.5",
+  "bet_type": "Spread",
+  "opponent": "BYU",
+  "result": "W",
+  "final_score": "BYU 31 - Indiana 21",
+  "units": "1"
+ },
+ {
+  "id": "B121",
+  "game_date": "2026-12-19",
+  "weekend": "2026-12-20",
+  "nfl_week": "15",
+  "league": "CFB",
+  "pick": "Iowa +3.5",
+  "bet_type": "Spread",
+  "opponent": "Tennessee",
+  "result": "W",
+  "final_score": "Iowa 25 - Tennessee 24",
+  "units": "1"
+ },
+ {
+  "id": "B122",
+  "game_date": "2026-12-19",
+  "weekend": "2026-12-20",
+  "nfl_week": "15",
+  "league": "CFB",
+  "pick": "Texas Tech +7.5",
+  "bet_type": "Spread",
+  "opponent": "Miami",
+  "result": "W",
+  "final_score": "Miami 35 - Texas Tech 33",
+  "units": "1"
+ },
+ {
+  "id": "B123",
+  "game_date": "2026-12-20",
+  "weekend": "2026-12-20",
+  "nfl_week": "15",
+  "league": "NFL",
+  "pick": "Jaguars/Texans Under 40.5",
+  "bet_type": "Under",
+  "opponent": "",
+  "result": "W",
+  "final_score": "Jaguars 16 - Texans 10 (26)",
+  "units": "1"
  }
 ]
