@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "id": "B124",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Buccaneers",
+  "home": "Falcons",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "40.5",
+  "picked_by": "System"
+ }
+]
