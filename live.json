@@ -9,5 +9,93 @@
   "side": "Under",
   "line": "40.5",
   "picked_by": "System"
+ },
+ {
+  "id": "B125",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Patriots",
+  "home": "Jets",
+  "bet_type": "Spread",
+  "side": "Jets",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B126",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Browns",
+  "home": "Ravens",
+  "bet_type": "Under",
+  "side": "Under",
+  "line": "42.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B127",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Chargers",
+  "home": "Dolphins",
+  "bet_type": "Spread",
+  "side": "Chargers",
+  "line": "-3.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B128",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Cardinals",
+  "home": "Saints",
+  "bet_type": "Over",
+  "side": "Over",
+  "line": "44",
+  "picked_by": "John"
+ },
+ {
+  "id": "B129",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Panthers",
+  "home": "Steelers",
+  "bet_type": "Over",
+  "side": "Over",
+  "line": "42.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B130",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Titans",
+  "home": "Raiders",
+  "bet_type": "Spread",
+  "side": "Raiders",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B131",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "49ers",
+  "home": "Chiefs",
+  "bet_type": "Spread",
+  "side": "49ers",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B132",
+  "league": "NFL",
+  "game_date": "2026-12-27",
+  "away": "Jaguars",
+  "home": "Cowboys",
+  "bet_type": "Spread",
+  "side": "Jaguars",
+  "line": "-3",
+  "picked_by": "John"
  }
 ]
