@@ -1,1 +1,145 @@
-[]
+[
+ {
+  "id": "B133",
+  "league": "CFB",
+  "game_date": "2026-12-30",
+  "away": "Penn State",
+  "home": "Kentucky",
+  "bet_type": "Spread",
+  "side": "Penn State",
+  "line": "+3",
+  "picked_by": "John"
+ },
+ {
+  "id": "B134",
+  "league": "CFB",
+  "game_date": "2026-12-30",
+  "away": "Miami",
+  "home": "Utah",
+  "bet_type": "Spread",
+  "side": "Miami",
+  "line": "+1.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B135",
+  "league": "CFB",
+  "game_date": "2026-12-31",
+  "away": "Florida",
+  "home": "Nebraska",
+  "bet_type": "Spread",
+  "side": "Florida",
+  "line": "-2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B136",
+  "league": "CFB",
+  "game_date": "2026-12-31",
+  "away": "SMU",
+  "home": "UCLA",
+  "bet_type": "Spread",
+  "side": "SMU",
+  "line": "+8.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B137",
+  "league": "CFB",
+  "game_date": "2026-12-31",
+  "away": "USC",
+  "home": "Ole Miss",
+  "bet_type": "Spread",
+  "side": "Ole Miss",
+  "line": "-3",
+  "picked_by": "John"
+ },
+ {
+  "id": "B138",
+  "league": "CFB",
+  "game_date": "2026-12-31",
+  "away": "Baylor",
+  "home": "Missouri",
+  "bet_type": "Spread",
+  "side": "Baylor",
+  "line": "+3",
+  "picked_by": "John"
+ },
+ {
+  "id": "B139",
+  "league": "NFL",
+  "game_date": "2026-12-31",
+  "away": "Ravens",
+  "home": "Bengals",
+  "bet_type": "Spread",
+  "side": "Ravens",
+  "line": "+11.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B140",
+  "league": "CFB",
+  "game_date": "2027-01-01",
+  "away": "Iowa",
+  "home": "Notre Dame",
+  "bet_type": "Spread",
+  "side": "Iowa",
+  "line": "+10.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B141",
+  "league": "CFB",
+  "game_date": "2027-01-01",
+  "away": "BYU",
+  "home": "Georgia",
+  "bet_type": "Spread",
+  "side": "BYU",
+  "line": "+17.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B142",
+  "league": "CFB",
+  "game_date": "2027-01-01",
+  "away": "Texas",
+  "home": "Wake Forest",
+  "bet_type": "Spread",
+  "side": "Wake Forest",
+  "line": "+4",
+  "picked_by": "John"
+ },
+ {
+  "id": "B143",
+  "league": "CFB",
+  "game_date": "2027-01-01",
+  "away": "Texas",
+  "home": "Wake Forest",
+  "bet_type": "Over",
+  "side": "Over",
+  "line": "43.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B144",
+  "league": "CFB",
+  "game_date": "2027-01-02",
+  "away": "Oklahoma",
+  "home": "Wisconsin",
+  "bet_type": "Spread",
+  "side": "Wisconsin",
+  "line": "+2.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B145",
+  "league": "NFL",
+  "game_date": "2027-01-03",
+  "away": "Saints",
+  "home": "Falcons",
+  "bet_type": "Spread",
+  "side": "Falcons",
+  "line": "+2.5",
+  "picked_by": "John"
+ }
+]
