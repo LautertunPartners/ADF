@@ -141,5 +141,27 @@
   "side": "Falcons",
   "line": "+2.5",
   "picked_by": "John"
+ },
+ {
+  "id": "B146",
+  "league": "CFB",
+  "game_date": "2027-01-02",
+  "away": "Iowa State",
+  "home": "LSU",
+  "bet_type": "Spread",
+  "side": "LSU",
+  "line": "-6.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B147",
+  "league": "NFL",
+  "game_date": "2027-01-02",
+  "away": "Chiefs",
+  "home": "Chargers",
+  "bet_type": "Spread",
+  "side": "Chiefs",
+  "line": "-7.5",
+  "picked_by": "John"
  }
 ]
