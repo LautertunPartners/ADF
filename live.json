@@ -163,5 +163,38 @@
   "side": "Chiefs",
   "line": "-7.5",
   "picked_by": "John"
+ },
+ {
+  "id": "B148",
+  "league": "CFB",
+  "game_date": "2027-01-02",
+  "away": "Memphis",
+  "home": "Louisiana Tech",
+  "bet_type": "Spread",
+  "side": "Louisiana Tech",
+  "line": "+11",
+  "picked_by": "John"
+ },
+ {
+  "id": "B149",
+  "league": "CFB",
+  "game_date": "2027-01-02",
+  "away": "Ohio",
+  "home": "North Dakota State",
+  "bet_type": "Spread",
+  "side": "North Dakota State",
+  "line": "-9.5",
+  "picked_by": "John"
+ },
+ {
+  "id": "B150",
+  "league": "NFL",
+  "game_date": "2027-01-02",
+  "away": "Commanders",
+  "home": "Jaguars",
+  "bet_type": "Spread",
+  "side": "Jaguars",
+  "line": "-6.5",
+  "picked_by": "John"
  }
 ]
